@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tameem page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+<style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+        
+        }
+        .root{
+             background-color:#EFECE3; 
+             min-height: 100vh;
+             width: 100vw;
+             font-family: "Amarna", sans-serif;
+             overflow-x: hidden;
+             overflow-y: auto;
+             
+        }
+        .sec1{
+            z-index: 1;
+             background-color:  #8FABD4;
+            display: flex;
+            justify-content: space-between;
+            box-shadow: 0px 2px 10px #F4EAE0;
+            width: 100vw;
+            height: 60px;
+            position:fixed
+            
+            
+            
+        }
+        .sec1 .logo{
+            font-size: 12px;
+            margin: 15px 40px;
+        }
+        .sec1 .list {
+            margin: 20px 40px;
+        }
+        .sec1 .list a{
+            text-decoration: none;
+            color: #000;
+            margin: 0 10px;
+        }
+        .sec1 .list a:hover{
+            background-color: #000;
+            border:1px solid #8FABD4;
+            border-radius: 8px;
+            color: rgb(244, 223, 200);
+            padding: 7px;
+            transition: 0.8s;   
+        }
+        /*  */
+
+        .root .sec1_2{
+            scroll-margin-top: 100px;
+            margin-top: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            line-height:65px;
+            margin-bottom: 400px;
+        }  
+    .root .sec2{
+         scroll-margin-top: 80px; 
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+        background-color:  #8FABD4; /*rgb(244, 223, 200)*/
+        text-align: center;
+        margin: 200px 200px;
+        border-radius: 50px;
+        box-shadow: 3px 5px 6px 2px rgb(250, 218, 187),-3px -5px 6px 2px rgb(250, 218, 187)
+        
+        /* margin-bottom: 200px; */
+    }
+    .root .sec2 h1{
+     margin-bottom: 140px;
+    }
+    .root .sec2 p{
+        margin-top: 50px;
+        width: 400px;
+        line-height: 25px;
+        letter-spacing: 1px;
+       
+    }
+    .root .sec2 .pr{
+        line-height: 2px;
+    }
+    
+
+    .root .sec3 {
+        z-index: 3;
+        margin-top: 600px;
+        width: 100%;
+        background-color: #8FABD4;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    .root .sec3 .card{
+        border: 1px solid #FAF6F0;
+        background-color: #EFECE3;
+        width: 300px;
+        height: 300px;
+        margin-top: 200px;
+        margin-bottom: 50px;
+        outline: none;
+        border-radius: 15px;
+        box-shadow: 0px 5px 3px #00000075, 5px 0px 3px #00000075;
+        margin-left: 40px;
+        margin-right:40px ;
+
+    }
+    .root .sec3 .card .imges{
+        width: 300px;
+        padding: 10px;
+    }
+    .root .sec3 .card h1,p{
+        font-size: 20px;
+        text-align: center;
+    }
+    .root .sec3 .card a button{ 
+        border: none;
+        position: relative;
+        left: 70px;
+        top: 20px;
+        padding: 5px;
+        width: 150px;
+        background-color: #F4DFC8;
+        font-size: 16px;
+        border-radius: 12px;
+        cursor:grab;
+    }
+    .root .sec3 .card:hover{
+        background-color: #000;
+        color: #F4DFC8;
+        cursor: pointer;
+         box-shadow: 0px 9px 2px #00000075, 9px 0px 2px #00000075;
+         height: 320px;
+         transition: 1.5s;
+    }
+
+   
+    .root .sec4{
+         scroll-margin-top: 100px;
+    }
+     .root .sec4 .skills{
+        scroll-margin-top: 2000px;
+
+        height: 500px;
+         margin-top: 100px; 
+        background-color:#8FABD4; 
+        text-align: center;
+        margin: 200px 200px;
+        border-radius: 50px;
+        box-shadow: 3px 5px 6px 2px rgb(250, 218, 187),-3px -5px 6px 2px rgb(250, 218, 187)     
+    }
+    .root .sec4 .skill_item{
+     display: flex;
+    justify-content: space-evenly;
+
+    
+     
+    }
+    
+     .root .sec4 h1{
+        padding: 25px;
+        font-size: 50px;
+        margin-bottom: 20px;
+     }
+     .root .sec4 button{
+        border: none;
+        background-color:#4a70a998;
+        font-size: x-large;
+        border-radius: 12px;
+        padding: 12px;
+     }
+     .root .sec4 button a{
+        color: #000;
+        text-decoration: none;
+     }
+     .root .sec4 .skill_item .item{
+        margin: 50px;
+     }
+     .root .sec4 .effect:hover{
+        cursor: grab;
+     }
+     .root .sec4_2 .cards{
+        display: flex;
+        justify-content: space-around;
+     }
+     .root .sec4_2{
+        z-index: 5;
+        margin-top: 600px;
+        width: 100%;
+        background-color: #8FABD4;
+        margin-bottom: 400px;
+        scroll-margin-top: 100px;
+     }
+     .root .sec4_2 .card{
+        height: 400px;
+        width: 60%;
+        background-color: #f4dfc893;
+        margin: 100px;
+        border-radius: 10px;
+        
+     } 
+     .root .sec4_2 h1{
+        text-align: center;
+        font-size: 40px;
+     }
+
+     .root .sec5{
+             background-color: #8FABD4; 
+            
+            box-shadow: 0px 2px 10px #F4EAE0;
+            width: 100vw;  
+            height: 200px;   
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+     }
+     .root .sec5 h1{
+       text-align: center;
+       padding: 50px;
+       font-size: 35px;
+     }
+     .root .sec5  .element{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+     .root .sec5 .element a{
+        padding: 15px;
+     }
+     .root .sec5 .element #a1:hover,#a2:hover,#a3:hover,#a4:hover{ 
+        cursor: grab;
+      }
+           
+@media  screen and (max-width: 600px) {
+        .sec1{
+            flex-direction: column;
+            height: 120px;
+        }
+        .sec1 .logo{
+            font-size: 10px;
+            text-align: center;
+        }
+        .sec1 .list {
+            margin: 20px 0px;
+            position: relative;
+            top: 10px;
+            left: 15%;
+        }
+        
+    .root .sec2{
+
+         scroll-margin-top: 200px;
+        min-width: 400px;
+        position: relative;
+        right: 20%;
+    }
+    .root .sec2 h1{
+     margin-bottom: 110px;
+    }
+    .root .sec2 p{    
+        width: 300px;     
+    }
+    .root .sec2:hover{
+        margin: none;
+        border-radius: none;
+        box-shadow:none;
+        transition: none;  
+    }
+    .root .sec3 {
+        scroll-margin-top: 200px;
+        margin-top: 300px;
+    }
+    .root .sec3 .card{
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .root .sec4{
+         scroll-margin-top: 200px;
+         position: relative;
+         right: 10%;
+    }
+     .root .sec4 .skills{
+        height: 500px; 
+        margin: 100px 100px;  
+        min-width: 450px;   
+    }
+     .root .sec4 h1{
+        font-size: 40px;
+     }
+     
+     .root .sec4 .skill_item .item{
+        margin: 1px;
+     }
+     
+     .root .sec4_2 .cards{
+        
+        flex-direction: column;
+     }
+     .root .sec4_2{
+        margin-top: 600px;
+        margin-bottom: 400px;
+        scroll-margin-top: 200px;
+     }
+     .root .sec4_2 .card{
+        height: 300px;
+        margin: 50px;
+        position: relative;
+        left: 10%;
+     } 
+     .root .sec4_2 h1{
+        font-size: 30px;
+     }}
+    
+
+
+@media  screen and (min-width: 600px) {
+     .sec1{
+            flex-direction: column;
+            text-align: center;
+            height: 120px;
+        }
+       
+        .sec1 .list {
+            margin: 10px 10px;
+            position: relative;
+            top: 0px;
+            left: 3%;
+        }  
+    .root .sec2{
+        min-width: 500px;
+    }
+    
+    .root .sec3 .card{
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .root .sec4{
+         right: 20%;
+          scroll-margin-top:200px ;
+    }
+     .root .sec4 .skills{
+       
+        height: 450px; 
+        margin:100px 50px;  
+        min-width: 450px;   
+    }
+     .root .sec4 h1{
+        font-size: 40px;
+     }
+     
+     .root .sec4 .skill_item .item{
+        margin: 1px;
+     }
+     
+     .root .sec4_2 .cards{
+        
+        flex-direction: column;
+     }
+     .root .sec4_2{
+        margin-top: 600px;
+        margin-bottom: 400px;
+        scroll-margin-top: 200px;
+     }
+     .root .sec4_2 .card{
+        height: 300px;
+        margin: 50px;
+        position: relative;
+        left: 15%;
+     } 
+     .root .sec4_2 h1{
+        font-size: 30px;
+        margin-bottom: 40px;
+     }
+}
+
+
+@media  screen and (min-width: 768px) {
+    .sec1{
+            flex-direction: column;
+            text-align: center;
+            height: 120px;
+        }
+       
+        .sec1 .list {
+            margin: 10px 10px;
+            position: relative;
+            top: 0px;
+            left: 3%;
+        }  
+    .root .sec2{
+        scroll-margin-top: 200px;
+        min-width: 600px;
+        position: relative;
+        right: 10%;
+    }
+    
+    .root .sec3 .card{
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .root .sec4{
+        margin-top: 200px;
+         right: 20%;
+          scroll-margin-top:200px ;
+    }
+     .root .sec4 .skills{
+       
+        height: 450px; 
+        margin:100px 50px;  
+        min-width: 450px;   
+    }
+     .root .sec4 h1{
+        font-size: 40px;
+     }
+     
+     .root .sec4 .skill_item .item{
+        margin: 1px;
+     }
+     
+     .root .sec4_2 .cards{
+        
+        flex-direction: column;
+     }
+     .root .sec4_2{
+        margin-top: 600px;
+        margin-bottom: 400px;
+        scroll-margin-top: 200px;
+     }
+     .root .sec4_2 .card{
+        height: 300px;
+        margin: 50px;
+        position: relative;
+        left: 15%;
+     } 
+     .root .sec4_2 h1{
+        font-size: 40px;
+        margin-bottom: 40px;
+     }
+}
+
+
+@media screen and (min-width: 992px) {
+    .sec1{
+            flex-direction: row;
+            text-align: center;
+            height: 70px;
+        }
+        .sec1 .list {
+            margin: 20px 60px;
+        }  
+    .root .sec2{
+       
+        min-width: 800px;
+        scroll-margin-top: 100px;
+    }
+    
+    .root .sec3 .card{
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .root .sec4{
+        
+         right: 20%;
+          scroll-margin-top:200px ;
+    }
+     .root .sec4 .skills{
+       
+        height: 450px; 
+        margin:100px 50px;  
+        min-width: 450px;   
+    }
+     .root .sec4 h1{
+        font-size: 40px;
+     }
+     
+     .root .sec4 .skill_item .item{
+        margin: 1px;
+     }
+     
+     .root .sec4_2 .cards{
+        
+        flex-direction: column;
+     }
+     .root .sec4_2{
+        margin-top: 600px;
+        margin-bottom: 400px;
+        scroll-margin-top: 200px;
+     }
+     .root .sec4_2 .card{
+        height: 300px;
+        margin: 50px;
+        position: relative;
+        left: 15%;
+     } 
+     .root .sec4_2 h1{
+        font-size: 30px;
+        margin-bottom: 40px;
+     }
+}
+
+
+@media screen and (min-width: 1200px) {
+     .sec1{
+            flex-direction: row;
+            text-align: center;
+            height: 70px;
+        }
+        .sec1 .list {
+            margin: 20px 60px;
+        }  
+    .root .sec2{
+       
+        width: 900px;
+        
+        scroll-margin-top: 100px;
+        position: relative;
+        right: 0%;
+    }
+    .root .sec3{
+        scroll-margin-top:100px ;
+    }
+    .root .sec3 .card{
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .root .sec4{
+        
+         right: 20%;
+          scroll-margin-top:200px ;
+    }
+     .root .sec4 .skills{
+       
+        height: 450px; 
+        margin:100px 50px;  
+        min-width: 450px;   
+    }
+     .root .sec4 h1{
+        font-size: 40px;
+     }
+     
+     .root .sec4 .skill_item .item{
+        margin: 1px;
+     }
+     
+     .root .sec4_2 .cards{
+        
+        flex-direction: column;
+     }
+     .root .sec4_2{
+        margin-top: 600px;
+        margin-bottom: 400px;
+        scroll-margin-top: 200px;
+     }
+     .root .sec4_2 .card{
+        width: 500px;
+        height: 250px;
+        margin: 80px;
+        position: relative;
+        left: 30%;
+     } 
+     .root .sec4_2 h1{
+        font-size: 30px;
+        margin-bottom: 40px;
+     }
+      .root .sec4_2 h1{
+        text-align: center;
+        font-size: 35px;
+        position: relative;
+        top: 30px;
+     }
+}
+     
+     
+    </style>
+<body>
+    <div class="root">
+        <header class="sec1">
+        <div class="logo">
+            <h1>TAMEEM OBEIDAT</h1>
+        </div>
+        <div class="list">
+            <a href="#about">About</a>
+            <a href="#pro">Project</a>
+            <a href="#skills">Skills</a>
+            <a href="#service">Services</a>
+            <a href="#con">Contact</a>
+        </div>
+      </header>
+      <!--  -->
+
+        <section class="sec1_2">
+            <h1>WELCOME TO MY PORTFOLIO!</h1>
+            <P> Scroll down to learn more about me</P>
+            <img src="hand-finger-pointing-down.png"  width="50px;">
+        </section>
+        <!--  -->
+
+        <section id="about" class="sec2">
+            <div class="animation"></div>
+             <h1 >About</h1>
+             <div class="pr">
+            <h2>I am Tameem Obeidat</h2>
+            <p>A student at Yarmouk University,
+                 Faculty of Information Technology and Computer Science,
+                 majoring in Computer Information Systems.
+                 On my way to becoming a full-stack developer.</p></div>
+        </section>
+        <!--  -->
+        
+<section id="pro" class="sec3">
+    
+    <div class="card">
+        <img src="./html1.png"  class="imges">
+        <h1>HTML</h1>
+        <p>This project is my first project using HTML.</p>
+        <a href="https://tameemobeidat.github.io/Home-Work/#">
+            <button>View</button> </a></div>
+     <div class="card">
+        <img src="./css1.png"  height="150px" class="imges">
+        <h1>HTML, CSS</h1>
+        <p>This project is made using HTML and CSS.</p>
+        <a href="https://tameemobeidat.github.io/Home-Work4/">
+            <button>View</button> </a></div>
+     <div class="card">
+        <img src="./css2.png" height="150" class="imges">
+        <h1>HTML,CSS</h1>
+        <p>This project is made using HTML and CSS.</p>
+        <a href="https://tameemobeidat.github.io/homework5fupdate/">
+            <button>View</button> </a></div>
+     <div class="card">
+        <img src="./mern.png" height="150" class="imges">
+        <h1>API</h1>
+        <p>This project is made using api.</p>
+        <a href="https://api-pro-git-main-tams-projects-77eef674.vercel.app/">
+            <button>View</button> </a></div>
+     <div class="card">
+        <img src="./Screenshot 2026-01-08 191335.png" height="150" class="imges">
+        <h1>MERN STACK</h1>
+        <p>This project is made using react.</p>
+        <a href="https://list-pro-pq6m.vercel.app/">
+            <button>View</button> </a></div>
+</section>
+<!--  -->
+
+ <section id="skills" class="sec4">
+   
+     <div class="skills">
+           <div><h1>Skills</h1></div>
+           <div class="skill_item">
+           <div class="item" >
+          <div class="effect"> <img src="./html-5.png" height="80px" style="margin-bottom: 40px;" ></div>
+         <div class="effect"> <img src="./css.png" height="80px"></div></div>
+
+         <div class="item">
+         <div class="effect"> <img src="./js.png" height="80px" style="margin-bottom: 40px;"></div>
+         <div class="effect">  <img src="./nodejs.png" height="80px"></div></div>
+
+         <div class="item">
+         <div class="effect"><img src="./react.png" height="80px" style="margin-bottom: 40px;"></div>
+         
+         <div class="effect"><img src="./gear.png" height="80px"></div></div>
+
+         <div class="item">
+         <div class="effect"><img src="./python.png" height="80px" style="margin-bottom: 40px;"></div>
+         <div class="effect"><img src="./php.png" height="80px"></div></div>
+         <div class="item">
+         <div class="effect"><img src="./oracle.png" height="80px" style="margin-bottom: 40px;"></div>
+         <div class="effect"> <img src="./database.png" height="80px"></div></div>
+    </div> 
+</section>
+<section class="sec4_2" id="service">
+    <h1>Services</h1>
+    <div class="cards">
+    <div class="card">
+        <h1 style="margin: 40px; font-size: 25px;">Front-End Development</h1>
+        <img src="creative.png" width="200px">
+    </div>
+    <div class="card">
+        <h1 style="margin: 40px; font-size: 25px;">Back-End Services</h1>
+        <img src="coding.png" width="200px" >
+    </div>
+    <div class="card">
+        <h1 style="margin: 40px; font-size: 25px;">Api Services</h1>
+        <img src="api.png" width="200px">
+    </div></div>
+</section>
+<footer id="con" class="sec5">
+    <h1>Contact</h1>
+    <div class="element">
+       <div class="contact">
+
+          <a  id="a1"   href="mailto:tameemobeidat275@gmail.com"><img src="gmail.png"  width="25px"></a>
+          <a  id="a2"   href="tel:0779239820"><img src="whatsapp.png"  width="25px"></a>
+          <a  id="a3"   href="https://t.me/+962772777108"><img src="telegram.png" width="25px"></a>
+          <a  id="a4"   href="https://www.instagram.com/t__ameem_obeidat_2004_?utm_source=qr&igsh=MXVnNmo1NmxmY2Jjdw=="><img src="instagram.png"  width="25px"></a></div></div>
+
+</footer>
+
+
+
+
+
+</div>
+</body>
+</html>
